@@ -1,124 +1,62 @@
-# Curriculo Vinicius Simas
+📱 Currículo Vinicius Simas
 
-App mobile de curriculo/portfolio feito com React Native + Expo Router. Os dados sao consumidos de uma API publicada na Vercel, que consulta um banco PostgreSQL no Neon.
+Aplicativo mobile de currículo e portfólio desenvolvido com React Native + Expo Router, consumindo dados de uma API hospedada na Vercel integrada ao banco PostgreSQL da Neon.
 
-## Tecnologias
-
-- React Native + Expo SDK
-- Expo Router
-- TypeScript
-- Node.js
-- Neon PostgreSQL
-- AsyncStorage para persistencia do tema
-- Expo Linear Gradient
-- Expo Google Fonts Space Grotesk
-
-## Rodar o projeto
-
-1. Instale dependencias:
-
-```bash
+🚀 Tecnologias Utilizadas
+⚛️ React Native
+📱 Expo SDK
+🧭 Expo Router
+🔷 TypeScript
+🟢 Node.js
+🐘 PostgreSQL (Neon)
+💾 AsyncStorage
+🌈 Expo Linear Gradient
+🔤 Expo Google Fonts — Space Grotesk
+📂 Funcionalidades
+🌗 Tema claro/escuro com persistência local
+📄 Exibição dinâmica de currículo via API
+📱 Interface responsiva e moderna
+🔗 Integração com links externos (GitHub, LinkedIn, demos)
+☁️ Backend hospedado na Vercel
+⚙️ Como Executar o Projeto
+1️⃣ Instale as dependências
 npm install
-```
+2️⃣ Configure o .env
 
-2. Crie o arquivo `.env` usando `.env.example` como base:
+Crie um arquivo .env baseado no .env.example:
 
-```bash
 DATABASE_URL=postgresql://USER:PASSWORD@HOST.neon.tech/DBNAME?sslmode=require
-PORT=3001
-HOST=0.0.0.0
 
 EXPO_PUBLIC_RESUME_API_URL=https://curriculo-express-livid.vercel.app/api/profile
-```
-
-3. Rode o app:
-
-```bash
+3️⃣ Inicie o projeto
 npm run start:lan
-```
 
-Como a API esta na Vercel, nao precisa deixar `npm run api` rodando para o app carregar os dados no celular.
+Caso o QR Code não funcione corretamente no celular:
 
-Se o modo LAN nao abrir o QR code no celular, tente:
-
-```bash
 npm run start:tunnel
-```
+🗄️ Estrutura do Banco de Dados
 
-## Estrutura do Neon
+O projeto utiliza PostgreSQL no Neon com tabelas organizadas para:
 
-O arquivo `server/schema.sql` cria as tabelas abaixo.
-
-### resume_profile
-
-- name
-- title
-- location
-- email
-- linkedin_url
-- summary
-- updated_at
-
-### resume_skill_group
-
-- title
-- items
-- display_order
-
-### resume_academic_experience
-
-- course
-- institution
-- period
-- status
-- details
-- display_order
-
-### resume_professional_experience
-
-- role
-- company
-- period
-- location
-- highlights
-- display_order
-
-### resume_project
-
-- title
-- context
-- year
-- description
-- tech
-- links
-- display_order
-
-Exemplo de `links`:
-
-```json
-[
-  { "label": "GitHub", "url": "https://github.com/seu-projeto" },
-  { "label": "Demo", "url": "https://seu-site.com" }
-]
-```
-
-### resume_certification
-
-- course
-- institution
-- period
-- details
-- display_order
-
-## Funcionalidade extra
-
-- Tema claro/escuro com toggle e persistencia local.
-
-## Publicar no Expo
-
-```bash
+👤 Perfil profissional
+🧠 Habilidades
+🎓 Formação acadêmica
+💼 Experiências profissionais
+🚀 Projetos
+📜 Certificações
+☁️ Deploy
+Publicar no Expo
 npx expo login
 npx expo publish
-```
 
-Apos publicar, o Expo vai gerar o link/QR code para o Expo Go.
+Após a publicação, o Expo irá gerar automaticamente um link e QR Code para abrir o aplicativo no Expo Go.
+
+📎 Links
+🌐 API: https://curriculo-express-livid.vercel.app
+💻 Front-end Mobile: React Native + Expo
+🛢️ Banco de Dados: Neon PostgreSQL
+👨‍💻 Autor
+
+Desenvolvido por Vinicius Simas
+🎓 Estudante de Sistemas para Internet
+💡 Desenvolvedor Full Stack Mobile & Web
